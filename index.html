@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프로그램 - 우리동네 에스테틱</title>
+    <meta name="description" content="우리동네 에스테틱의 1:1 맞춤 프리미엄 케어 프로그램을 소개합니다.">
+    <!-- Google Fonts: Pretendard -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-inner">
+            <h1 class="logo"><a href="#">우리동네 에스테틱</a></h1>
+            <nav class="gnb">
+                <ul>
+                    <li><a href="#">브랜드 스토리</a></li>
+                    <li><a href="#" class="active">프로그램</a></li>
+                    <li><a href="#">리얼 후기</a></li>
+                    <li><a href="#">오시는 길</a></li>
+                </ul>
+            </nav>
+            <div class="header-util">
+                <a href="#consultation" class="btn-outline">빠른 상담</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" aria-label="메뉴 열기">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="assets/images/main_hero.jpg" alt="우리동네 에스테틱 메인">
+            <div class="overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h2 class="fade-in-up">당신만을 위한<br>1:1 맞춤 프리미엄 케어</h2>
+            <p class="fade-in-up delay-1">머리부터 발끝까지, 내 몸에 가장 필요한 솔루션을 제안합니다.</p>
+        </div>
+    </section>
+
+    <!-- Program Info Section (Like Dalia Spa's All-in-one intro) -->
+    <section class="intro-section section-padding">
+        <div class="container text-center">
+            <span class="sub-title text-gold fade-in-up">Our Philosophy</span>
+            <h3 class="section-title fade-in-up">어떤 관리를 선택하든<br>전신의 밸런스를 맞춰드립니다</h3>
+            <p class="section-desc fade-in-up delay-1">단순히 한 부위만 관리하는 것이 아닙니다.<br>근본적인 원인을 파악하여 최상의 컨디션을 이끌어냅니다.</p>
+            <div class="features-grid">
+                <div class="feature-item fade-in-up delay-2">
+                    <div class="feature-icon">💆‍♀️</div>
+                    <h4>1:1 정밀 진단</h4>
+                    <p>피부 상태와 체형을 정확하게 분석하여 나만의 맞춤 솔루션을 제공합니다.</p>
+                </div>
+                <div class="feature-item fade-in-up delay-3">
+                    <div class="feature-icon">✨</div>
+                    <h4>프리미엄 수기 관리</h4>
+                    <p>수년간의 노하우가 담긴 13가지 테크닉으로 깊은 릴랙싱을 선사합니다.</p>
+                </div>
+                <div class="feature-item fade-in-up delay-4">
+                    <div class="feature-icon">🌿</div>
+                    <h4>올인원 시스템</h4>
+                    <p>페이셜 케어라도 두피, 목, 어깨 등 전반적인 순환 관리가 포함됩니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program List Section -->
+    <section class="program-section section-padding bg-light">
+        <div class="container">
+            <h3 class="section-title text-center fade-in-up">프로그램 안내</h3>
+            
+            <!-- Category Tabs -->
+            <div class="program-tabs fade-in-up delay-1">
+                <button class="tab-btn active" data-target="all">전체</button>
+                <button class="tab-btn" data-target="wedding">웨딩 케어</button>
+                <button class="tab-btn" data-target="facial">페이셜 케어</button>
+                <button class="tab-btn" data-target="body">바디 케어</button>
+                <button class="tab-btn" data-target="special">스페셜 케어</button>
+            </div>
+
+            <!-- Program Grid -->
+            <div class="program-grid">
+                <!-- Item 1: Wedding -->
+                <article class="program-card fade-in-up" data-category="wedding">
+                    <div class="card-img">
+                        <img src="assets/images/program_wedding.jpg" alt="스페셜 웨딩 케어" onerror="this.src='https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=1974&auto=format&fit=crop'">
+                        <div class="card-tag">Best</div>
+                    </div>
+                    <div class="card-content">
+                        <span class="category-name">웨딩 케어</span>
+                        <h4 class="program-title">스페셜 웨딩 케어</h4>
+                        <p class="program-desc">머리부터 발끝까지 완벽한 드레스핏과 빛나는 피부를 위한 신부 맞춤 관리</p>
+                        <div class="program-meta">
+                            <span><i class="icon-clock"></i> 120분</span>
+                            <span><i class="icon-steps"></i> 전신 코스</span>
+                        </div>
+                        <button class="btn-detail">자세히 보기</button>
+                    </div>
+                </article>
+
+                <!-- Item 2: Facial -->
+                <article class="program-card fade-in-up delay-1" data-category="facial">
+                    <div class="card-img">
+                        <img src="assets/images/facial_care.jpg" alt="작은 얼굴 관리">
+                    </div>
+                    <div class="card-content">
+                        <span class="category-name">페이셜 케어</span>
+                        <h4 class="program-title">작은 얼굴 관리</h4>
+                        <p class="program-desc">얼굴의 비대칭을 잡고 탄력을 부여하여 입체적이고 작은 얼굴 라인 완성</p>
+                        <div class="program-meta">
+                            <span><i class="icon-clock"></i> 90분</span>
+                            <span><i class="icon-steps"></i> 얼굴 + 상체</span>
+                        </div>
+                        <button class="btn-detail">자세히 보기</button>
+                    </div>
+                </article>
+
+                <!-- Item 3: Facial -->
+                <article class="program-card fade-in-up delay-2" data-category="facial">
+                    <div class="card-img">
+                        <img src="assets/images/program_facial2.jpg" alt="트러블 집중 케어" onerror="this.src='https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=2070&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-content">
+                        <span class="category-name">페이셜 케어</span>
+                        <h4 class="program-title">트러블 집중 케어</h4>
+                        <p class="program-desc">피부 장벽을 강화하고 유수분 밸런스를 맞춰 깨끗한 피부로 회복</p>
+                        <div class="program-meta">
+                            <span><i class="icon-clock"></i> 90분</span>
+                            <span><i class="icon-steps"></i> 얼굴 집중</span>
+                        </div>
+                        <button class="btn-detail">자세히 보기</button>
+                    </div>
+                </article>
+
+                <!-- Item 4: Body -->
+                <article class="program-card fade-in-up" data-category="body">
+                    <div class="card-img">
+                        <img src="assets/images/treatment_room.jpg" alt="전신 슬리밍 관리">
+                    </div>
+                    <div class="card-content">
+                        <span class="category-name">바디 케어</span>
+                        <h4 class="program-title">전신 슬리밍 관리</h4>
+                        <p class="program-desc">체내 노폐물 배출을 돕고 군살을 정리하여 매끄러운 바디 라인 형성</p>
+                        <div class="program-meta">
+                            <span><i class="icon-clock"></i> 100분</span>
+                            <span><i class="icon-steps"></i> 전신 코스</span>
+                        </div>
+                        <button class="btn-detail">자세히 보기</button>
+                    </div>
+                </article>
+
+                <!-- Item 5: Body -->
+                <article class="program-card fade-in-up delay-1" data-category="body">
+                    <div class="card-img">
+                        <img src="assets/images/program_body2.jpg" alt="상체 순환 관리" onerror="this.src='https://images.unsplash.com/photo-1519823551278-64ac92734fb1?q=80&w=1974&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-content">
+                        <span class="category-name">바디 케어</span>
+                        <h4 class="program-title">상체/하체 순환 관리</h4>
+                        <p class="program-desc">뭉친 근육을 풀고 부종을 완화시켜 가벼운 몸 상태를 만들어주는 부분 케어</p>
+                        <div class="program-meta">
+                            <span><i class="icon-clock"></i> 60분</span>
+                            <span><i class="icon-steps"></i> 부분 집중</span>
+                        </div>
+                        <button class="btn-detail">자세히 보기</button>
+                    </div>
+                </article>
+
+                <!-- Item 6: Special -->
+                <article class="program-card fade-in-up delay-2" data-category="special">
+                    <div class="card-img">
+                        <img src="assets/images/program_special.jpg" alt="산전/산후 스페셜 케어" onerror="this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059e98b?q=80&w=2069&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-content">
+                        <span class="category-name">스페셜 케어</span>
+                        <h4 class="program-title">산전/산후 맘스 케어</h4>
+                        <p class="program-desc">임신과 출산으로 인해 변화된 체형과 호르몬 밸런스를 건강하게 회복</p>
+                        <div class="program-meta">
+                            <span><i class="icon-clock"></i> 100분</span>
+                            <span><i class="icon-steps"></i> 임산부 맞춤</span>
+                        </div>
+                        <button class="btn-detail">자세히 보기</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="consultation" class="cta-section section-padding">
+        <div class="container text-center">
+            <h3 class="section-title text-white fade-in-up">지금 바로 전문가와 상담하세요</h3>
+            <p class="section-desc text-white fade-in-up delay-1" style="opacity: 0.8;">고객님의 피부 고민을 듣고 가장 최적화된 프로그램을 추천해 드립니다.</p>
+            <div class="cta-buttons fade-in-up delay-2">
+                <a href="#" class="btn-primary btn-large">간편 상담 예약</a>
+                <a href="#" class="btn-secondary btn-large">카카오톡 1:1 문의</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <h2 class="footer-logo">우리동네 에스테틱</h2>
+                <p>프리미엄 1:1 맞춤 에스테틱 브랜드</p>
+                <ul class="contact-info">
+                    <li><strong>주소:</strong> 서울특별시 강남구 에스테틱로 123, 프리미엄 빌딩 3층</li>
+                    <li><strong>전화:</strong> 02-1234-5678</li>
+                    <li><strong>운영시간:</strong> 평일 10:00 - 21:00 / 토요일 10:00 - 18:00 (일요일, 공휴일 휴무)</li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">이용약관</a></li>
+                    <li><a href="#">개인정보처리방침</a></li>
+                    <li><a href="#">공지사항</a></li>
+                    <li><a href="#">자주 묻는 질문</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 우리동네 에스테틱. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA -->
+    <a href="#consultation" class="floating-cta" aria-label="상담 예약">
+        💬
+    </a>
+
+    <!-- Modal (Hidden by default) -->
+    <div class="modal-overlay" id="programModal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="닫기">×</button>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img src="" alt="프로그램 상세 이미지" id="modalImg">
+                </div>
+                <div class="modal-info">
+                    <span class="category-name" id="modalCategory">카테고리</span>
+                    <h3 class="program-title" id="modalTitle">프로그램 이름</h3>
+                    <p class="program-desc" id="modalDesc">프로그램 상세 설명이 들어갑니다.</p>
+                    
+                    <div class="program-steps">
+                        <h4>관리 순서</h4>
+                        <ol id="modalSteps">
+                            <li>클렌징 및 각질 케어</li>
+                            <li>데콜테 및 목 어깨 관리</li>
+                            <li>맞춤형 수기 관리 (작은 얼굴/윤곽)</li>
+                            <li>맞춤 앰플 및 팩 도포</li>
+                            <li>마무리 및 릴랙싱 스트레칭</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <a href="#consultation" class="btn-primary modal-btn">이 프로그램 상담하기</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
